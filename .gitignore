@@ -1,6 +1,7 @@
-# Python
+# Python bytecode and virtual environments
 __pycache__/
 *.py[cod]
+*.pyc
 *$py.class
 *.so
 .Python
@@ -11,8 +12,8 @@ env*/
 .python-version
 pip-wheel-metadata/
 *.egg-info/
-dist/
 build/
+dist/
 .eggs/
 
 # Environment files and local secrets
@@ -22,7 +23,7 @@ build/
 *.pem
 *.key
 
-# Test, coverage and tooling caches
+# Test, coverage, and tooling caches
 .pytest_cache/
 .mypy_cache/
 .ruff_cache/
@@ -33,7 +34,7 @@ htmlcov/
 .tox/
 .nox/
 
-# Node and frontend tooling artifacts
+# Front-end dependencies and generated output
 node_modules/
 npm-debug.log*
 yarn-debug.log*
@@ -41,9 +42,8 @@ yarn-error.log*
 pnpm-debug.log*
 .parcel-cache/
 .vite/
-dist/
 
-# Runtime data, logs and local database files
+# Runtime data, logs, and local databases
 *.log
 *.pid
 *.sqlite
@@ -58,15 +58,13 @@ docker-compose.local.yml
 .docker/
 volumes/
 
-# Operating system files
+# Operating system and editor files
 .DS_Store
 .DS_Store?
 Thumbs.db
 ehthumbs.db
 Desktop.ini
 $RECYCLE.BIN/
-
-# Editors and IDEs
 .vscode/*
 !.vscode/extensions.json
 !.vscode/settings.example.json
@@ -75,9 +73,10 @@ $RECYCLE.BIN/
 *.swo
 *~
 
-# Temporary files
+# Temporary files and directories
 *.tmp
 *.temp
 .tmp/
 tmp/
 temp/
+**/.tempmediaStorage/
